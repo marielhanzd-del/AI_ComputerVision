@@ -1,0 +1,15 @@
+Phone Detection Summary Report
+========================================
+
+Processing Statistics:
+- Total frames processed: 70
+- Frames with phone usage: 0
+- Total phone detections: 0
+- Phone usage percentage: 0.00%
+
+Performance Metrics:
+- Processing time: 138.51 seconds
+- Processing speed: 0.51 FPS
+- Real-time factor: 0.02x
+
+Phone Usage Timeline:
